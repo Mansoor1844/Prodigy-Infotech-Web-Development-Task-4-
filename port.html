@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mohammed Mansoor Ahmed - Portfolio</title>
+<style>
+  body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #242424;
+    min-height: 100vh;
+    /* Use your uploaded image as background */
+    background: url('photo-1513530534585-c7b1394c6d51.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+  }
+
+  /* Overlay for readability */
+  body::before {
+    content: "";
+    display: block;
+    position: fixed;
+    left: 0; top: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(165, 228, 249, 0.75);
+    z-index: -1;
+  }
+
+  header {
+    text-align: center;
+    margin-top: 48px;
+    margin-bottom: 12px;
+  }
+  header img {
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    border: 4px solid #446942;
+    object-fit: cover;
+    margin-bottom: 14px;
+    background: #fff;
+  }
+  header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.25em;
+    color: #222;
+  }
+  header p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #444;
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: rgba(0, 153, 255, 0.12);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 500;
+  }
+  nav a {
+    color: #0571c6;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1.08rem;
+    padding: 6px 15px;
+    border-radius: 7px;
+    transition: background 0.25s, color 0.25s;
+  }
+  nav a.active,
+  nav a:hover {
+    background: #0099ff;
+    color: #d0b1b1;
+  }
+
+  main {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 0 18px 65px;
+  }
+  section {
+    background: rgba(10, 53, 82, 0.09);
+    border-radius: 14px;
+    padding: 28px 22px;
+    margin-bottom: 37px;
+    box-shadow: 0 2px 17px rgba(0,153,255,0.10);
+    transition: background 0.3s;
+  }
+  section:hover {
+    background: rgba(0,153,255,0.19);
+  }
+  section h2 {
+    margin-bottom: 24px;
+    border-left: 5px solid #143147;
+    padding-left: 12px;
+    font-size: 1.7rem;
+    color: #5ca7df;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px,1fr));
+    gap: 18px;
+  }
+  .card {
+    background: rgb(166, 203, 238);
+    border-radius: 11px;
+    box-shadow: 0 0 10px rgba(0,153,255,0.08);
+    padding: 17px 16px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: #000000;
+  }
+  .card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 5px 18px rgba(0,153,255,0.32);
+  }
+  .card h3 {
+    margin-bottom: 10px;
+    color: #0571c6;
+    font-size: 1.2rem;
+  }
+  .card p {
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .contact-info p {
+    font-size: 1.13rem;
+    margin-bottom: 12px;
+    color: #222;
+  }
+  .contact-info a {
+    color: #0099ff;
+    text-decoration: none;
+  }
+  .contact-info a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 600px) {
+    nav { gap: 12px; }
+    nav a { font-size: 1rem; }
+    section { padding: 18px 7px; }
+    header { margin-top: 28px;}
+    header h1 {font-size:2rem;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  
+  <h1>Mohammed Mansoor Ahmed</h1>
+  <p>Web Developer | Information Science Engineer</p>
+</header>
+
+<nav>
+  <a href="#work" class="active">My Work</a>
+  <a href="#projects">My Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <section id="work">
+    <h2>My Work</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Interactive Navigation Web App</h3>
+        <p>Developed dynamic navigation menus with hover and scroll effects, using modern HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="card">
+        <h3>Stopwatch Application</h3>
+        <p>Built a responsive stopwatch app with start, stop, and reset features for productivity and training measurements.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Designed and deployed a sleek portfolio site to showcase professional projects, skills, and technical experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>LinkedIn Branding</h3>
+        <p>Optimized LinkedIn profile with project announcements, professional branding, and interactive badges for networking.</p>
+      </div>
+      <div class="card">
+        <h3>Big Data Toolkit</h3>
+        <p>Explored distributed computing tools and data management using Hadoop ecosystem and CAP theorem for scalable analysis.</p>
+      </div>
+      <div class="card">
+        <h3>Fitness & Nutrition Guide</h3>
+        <p>Programmed a nutrition guide website with custom recipes, protein tracking, and training resources for gym users.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:mohammedmansoor@example.com">mohammedmansoor@example.com</a></p>
+      <p>Phone: +91 9876543210</p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/mohammed-mansoor-ahmed/" target="_blank">linkedin.com/in/mohammed-mansoor-ahmed</a></p>
+      <p>Location: Bangalore, India</p>
+    </div>
+  </section>
+</main>
+
+<script>
+const sections = document.querySelectorAll('main section');
+const navLinks = document.querySelectorAll('nav a');
+
+// Scroll navigation highlight
+window.addEventListener('scroll', () => {
+  let currentSectionId = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 80;
+    if (window.scrollY >= sectionTop) {
+      currentSectionId = section.getAttribute('id');
+    }
+  });
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('href') === '#' + currentSectionId) {
+      link.classList.add('active');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
